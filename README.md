@@ -259,4 +259,36 @@ solana-alpha-prime/
 ```
 
 ---
-*Disclaimer: This is a professional blueprint. Ensure appropriate hardware and security audits before deploying in high-stake production environments.*
+
+## 👨‍💻 Autor
+
+**Fernando Berumen**
+- LinkedIn: [Fernando Berumen](https://linkedin.com/in/fernandoberumen)
+- Email: ferdinand.daemontech@proton.me
+- Portfolio: [GitHub Portfolio](https://github.com/FerdinandMileto/Solana_Node_Prime)
+
+---
+
+## 📄 Licencia
+
+Este proyecto está bajo la Licencia MIT - ver [LICENSE.md](LICENSE.md) para detalles.
+
+---
+
+## 🙏 Agradecimientos
+
+- Solana Foundation
+- Comunidad de Rust & Python
+- Helius & DexScreener por sus APIs de alta calidad
+
+---
+
+## 📞 Soporte
+
+¿Preguntas o sugerencias?
+- Abre un [Issue](https://github.com/FerdinandMileto/Solana_Node_Prime/issues)
+- Revisa el [FAQ](docs/FAQ.md)
+
+---
+
+**Construido con ❤️ para la evolución del ecosistema de Solana**
