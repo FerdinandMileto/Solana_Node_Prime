@@ -1,0 +1,42 @@
+version: '3.8'
+
+services:
+  # Base de Datos para Histórico On-Chain
+  db:
+    image: postgres:15-alpine
+    container_name: alpha_prime_db
+    restart: always
+    environment:
+      POSTGRES_DB: solana_history
+      POSTGRES_USER: admin
+      POSTGRES_PASSWORD: ${DB_PASSWORD:-alpha_prime_2025}
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+      - ./init_db.sql:/docker-entrypoint-initdb.d/init_db.sql
+
+  # Monitoreo de Métricas (Nodo y ETL)
+  prometheus:
+    image: prom/prometheus:latest
+    container_name: alpha_prime_prometheus
+    restart: always
+    volumes:
+      - ./prometheus.yml:/etc/prometheus/prometheus.yml
+    ports:
+      - "9090:9090"
+
+  # Visualización de Dashboards
+  grafana:
+    image: grafana/grafana-oss:latest
+    container_name: alpha_prime_grafana
+    restart: always
+    ports:
+      - "3000:3000"
+    depends_on:
+      - prometheus
+    environment:
+      - GF_SECURITY_ADMIN_PASSWORD=admin
+
+volumes:
+  postgres_data:

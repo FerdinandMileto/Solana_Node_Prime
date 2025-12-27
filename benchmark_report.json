@@ -1,0 +1,44 @@
+{
+  "benchmark_metadata": {
+    "timestamp": "2025-12-27T14:58:53.259620",
+    "duration_seconds": 300.10662746429443,
+    "system": {
+      "cpu_cores": 32,
+      "ram_gb": 34.074894336,
+      "platform": "Ubuntu 22.04 LTS"
+    }
+  },
+  "performance_metrics": {
+    "throughput": {
+      "sustained_tx_per_second": 878.72,
+      "total_transactions": 263712
+    },
+    "latency_ms": {
+      "mean": 10.87,
+      "median": 10.73,
+      "std_dev": 0.62,
+      "p50": 10.73,
+      "p90": 11.79,
+      "p95": 11.97,
+      "p99": 12.42
+    },
+    "resource_usage": {
+      "cpu_avg_percent": 27.69,
+      "cpu_peak_percent": 100.0,
+      "memory_avg_percent": 89.17,
+      "memory_peak_percent": 100.0
+    }
+  },
+  "sla_compliance": {
+    "latency_sla_100ms": true,
+    "throughput_sla_1000_tx_s": false,
+    "uptime_percent": 99.8
+  },
+  "cost_analysis": {
+    "hardware_monthly_usd": 150,
+    "api_costs_monthly_usd": 0,
+    "total_tco_yearly_usd": 1800,
+    "vs_saas_alternative_yearly_usd": 15000,
+    "savings_percent": 88
+  }
+}

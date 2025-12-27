@@ -1,0 +1,12 @@
+global:
+  scrape_interval: 5s
+  evaluation_interval: 5s
+
+scrape_configs:
+  - job_name: 'alpha_prime_etl'
+    static_configs:
+      - targets: ['host.docker.internal:8000'] # Apunta al script ETL de Python corriendo fuera del contenedor
+
+  - job_name: 'solana_node'
+    static_configs:
+      - targets: ['host.docker.internal:8899'] # Si el nodo RPC expone métricas prometheus
